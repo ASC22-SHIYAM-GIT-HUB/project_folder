@@ -1,0 +1,33 @@
+
+    <html>
+    <head>
+        <title>Amazon UI Test Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; background: #fafafa; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid #bdbdbd; padding: 8px; text-align: left; }
+            th { background: #0288d1; color: #fff; }
+            .tc-id { background: #e0f7fa; font-weight: bold; }
+            .epic { background: #fff9c4; }
+            .user-story { background: #f3e5f5; }
+            .pass { color: #388e3c; font-weight: bold; }
+            .fail { color: #d32f2f; font-weight: bold; }
+            img { max-width: 200px; border: 1px solid #888; }
+        </style>
+    </head>
+    <body>
+        <h1>Amazon India UI Automation Test Report</h1>
+        <table>
+            <tr>
+                <th>Test Case ID</th>
+                <th>Epic</th>
+                <th>User Story</th>
+                <th>Test Step</th>
+                <th>Status</th>
+                <th>Screenshot</th>
+            </tr>
+    <tr><td class="tc-id" rowspan="3">TC001</td><td class="epic" rowspan="3">Search for a product and validate search results</td><td class="user-story" rowspan="3">As a user, I want to search for Samsung TVs so that I can view available products.</td><td>Navigate to Amazon India homepage</td><td class="pass" rowspan="3">Pass</td><td><img src="..\screenshots\TC001_step1_homepage_20251211_112301_814880.png" alt="screenshot"></td></tr><tr><td>Enter 'Samsung TV' in the search box and submit</td><td><img src="..\screenshots\TC001_step2_search_20251211_112306_002737.png" alt="screenshot"></td></tr><tr><td>Validate that search results are displayed</td><td><img src="..\screenshots\TC001_step3_results_20251211_112306_107684.png" alt="screenshot"></td></tr><tr><td class="tc-id" rowspan="3">TC002</td><td class="epic" rowspan="3">Apply a price filter and validate filtered results</td><td class="user-story" rowspan="3">As a user, I want to filter Samsung TVs by price so that I can view products within my budget.</td><td>Enter minimum and maximum price in the filter</td><td class="fail" rowspan="3">Fail</td><td></td></tr><tr><td>Click on the 'Go' button to apply the filter</td><td></td></tr><tr><td>Validate that filtered results are displayed</td><td></td></tr><tr><td class="tc-id" rowspan="3">TC003</td><td class="epic" rowspan="3">Add a product to the wishlist and validate the action</td><td class="user-story" rowspan="3">As a user, I want to add a Samsung TV to my wishlist so that I can purchase it later.</td><td>Select the first product from the filtered results</td><td class="fail" rowspan="3">Fail</td><td></td></tr><tr><td>Click on 'Add to Wishlist' button</td><td></td></tr><tr><td>Validate that the product is added to the wishlist (login may be required)</td><td></td></tr>
+        </table>
+    </body>
+    </html>
+    

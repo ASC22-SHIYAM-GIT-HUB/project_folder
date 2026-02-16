@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Automation Test Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .pass { color: green; font-weight: bold; }
+        .fail { color: red; font-weight: bold; }
+        img { max-width: 400px; border: 1px solid #ddd; margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <h1>E-Commerce Automation Test Report</h1>
+    <p><strong>Date:</strong> 2025-12-10 16:12:43</p>
+    <table>
+        <tr>
+            <th>Test Case ID</th>
+            <th>Description</th>
+            <th>Steps Executed</th>
+            <th>Status</th>
+            <th>Screenshots</th>
+        </tr>
+
+        <tr>
+            <td>TC001</td>
+            <td>Verify the search functionality for 'Samsung TV'.</td>
+            <td><ol><li>Navigate to the URL.</li><li>Locate the search bar.</li><li>Enter 'Samsung TV' and click the search button.</li></ol></td>
+            <td class="pass">Pass</td>
+            <td><a href="screenshots\TC001_Step1.png" target="_blank"><img src="screenshots\TC001_Step1.png" alt="screenshot"></a><br><a href="screenshots\TC001_Step2.png" target="_blank"><img src="screenshots\TC001_Step2.png" alt="screenshot"></a><br><a href="screenshots\TC001_Step3.png" target="_blank"><img src="screenshots\TC001_Step3.png" alt="screenshot"></a><br></td>
+        </tr>
+
+        <tr>
+            <td>TC002</td>
+            <td>Verify the filter functionality for the lowest price.</td>
+            <td><ol><li>Locate the filter element.</li><li>Apply the 'Lowest Price' filter.</li></ol></td>
+            <td class="pass">Pass</td>
+            <td><a href="screenshots\TC002_Step1.png" target="_blank"><img src="screenshots\TC002_Step1.png" alt="screenshot"></a><br><a href="screenshots\TC002_Step2.png" target="_blank"><img src="screenshots\TC002_Step2.png" alt="screenshot"></a><br></td>
+        </tr>
+
+        <tr>
+            <td>TC003</td>
+            <td>Verify the add-to-cart functionality for the first product.</td>
+            <td><ol><li>Click on the first product in the search results.</li><li>Add the product to the cart.</li></ol></td>
+            <td class="fail">Fail</td>
+            <td></td>
+        </tr>
+
+    </table>
+</body>
+</html>

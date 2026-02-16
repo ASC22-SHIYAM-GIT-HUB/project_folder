@@ -1,0 +1,93 @@
+
+    <html>
+    <head>
+        <title>Amazon India UI Automation Test Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid #ddd; padding: 8px; }
+            th { background-color: #f2f2f2; }
+            .pass { background-color: #c6efce; color: #006100; }
+            .fail { background-color: #ffc7ce; color: #9c0006; }
+            img { max-width: 200px; max-height: 150px; }
+        </style>
+    </head>
+    <body>
+        <h2>Amazon India UI Automation Test Report</h2>
+        <table>
+            <tr>
+                <th>Test Case ID</th>
+                <th>Description</th>
+                <th>Step</th>
+                <th>Status</th>
+                <th>Screenshot</th>
+            </tr>
+    
+            <tr>
+                <td>TC001</td>
+                <td>Search for a product using the search bar</td>
+                <td>Locate the search bar</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc001_searchbar_20251211-153608.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Enter the search term</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc001_entered_search_20251211-153608.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Submit the search</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc001_search_results_20251211-153611.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td>TC002</td>
+                <td>Sort the search results by Price: Low to High</td>
+                <td>Locate the sort dropdown</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc002_sort_dropdown_clicked_20251211-153611.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Select 'Price: Low to High'</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc002_sorted_20251211-153612.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td>TC003</td>
+                <td>Open the first product and attempt to add it to the wishlist</td>
+                <td>Locate all product results</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc003_product_list_20251211-153613.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Click the first product title link</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc003_product_page_20251211-153617.png" alt="screenshot"></td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Locate and click the add-to-list button</td>
+                <td class="pass">Pass</td>
+                <td><img src="..\screenshots\tc003_wishlist_clicked_20251211-153619.png" alt="screenshot"></td>
+            </tr>
+            
+        </table>
+    </body>
+    </html>
+    

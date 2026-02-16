@@ -1,0 +1,15 @@
+{
+  "data" : [
+  {
+    "UserName" : "rahulshettyacademy",
+    "PassWord" : "learning",
+    "ProductName" : "Blackberry"
+  },
+  {
+    "UserName" : "rahulshetty",
+    "PassWord" : "learning",
+    "ProductName" : "Nokia Edge"
+  }
+  ]
+
+}
